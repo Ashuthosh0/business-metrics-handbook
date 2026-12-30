@@ -1,0 +1,9 @@
+name,what_it_counts,kind,dated_by,system,responsible,update_rate,goal,alert_level,do_first,score_decision,score_influence,score_data,score_clarity,shown_on
+SAMPLE Signed value,Total of contracts signed with tax left out,Result,Signing date,CRM,Owner,Every night,Yearly plan,No alert,Raise it at the weekly meeting,2,1,2,2,Front page
+SAMPLE Invoiced,Total of invoices sent out with tax left out,Result,Date invoice went out,Accounting,Finance lead,Every night,Yearly plan,No alert,Look for work nobody has billed,2,1,2,2,Front page
+SAMPLE Collected,Money received with tax in and refunds taken off,Result,Date money arrived,Accounting,Finance lead,Every night,Cash plan,Under the cash floor,Ring the customers who owe most,2,1,2,2,Front page
+SAMPLE Overdue balance,What customers still owe after the due date,Driver,Due date,Accounting,Finance lead,Every night,Decide after 8 weeks,An invoice more than 60 days late,Ring that customer,2,2,2,2,Front page
+SAMPLE New leads per week,First-time enquirers without suppliers or tests,Driver,Date of first enquiry,CRM,Marketing lead,Every hour,Decide after 8 weeks,Less than 60% of a normal week,Ring the main number and send a test form,2,1,2,2,Front page
+SAMPLE Median time to first reply,Minutes until an enquirer gets a first answer from a person or a system,Driver,Date of first enquiry,CRM,Sales lead,Every hour,Decide after 8 weeks,More than 60 minutes during working hours,Find out who is on duty,2,2,1,2,Front page
+SAMPLE Conversion in 60 days,Portion of one month's leads who signed inside 60 days,Driver,Date of first enquiry,CRM,Sales lead,Every night,Decide after 3 settled months,No alert,Read through the reasons for lost deals,2,1,2,1,Front page
+SAMPLE Days in proposal stage,Median wait in days for proposals still open,Driver,Date it entered the stage,CRM,Sales lead,Every night,14,More than 21,Go through the open proposals,2,2,1,2,Front page
